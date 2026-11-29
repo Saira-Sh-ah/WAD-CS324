@@ -1,0 +1,73 @@
+/* By Mahnoor*/
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My products</title>
+    <!-- <link rel="stylesheet" href="../CSS/Colouring.css"> -->
+    <link rel="stylesheet" href="../CSS/WWD.css">
+    <link rel="stylesheet" href="../../CSS/index.css">
+</head>
+<body id="textColorBody">
+    <div id="header-container"></div>
+
+    <div class="layout">
+        <div id="sidebar-container"></div>
+        <main class="main-content" id="textColorBody">
+            <section class="page-heading">
+                <h1>My Products</h1>
+                <p id="textColorBody">
+                    View and manage your registered products,
+                    purchase details, and warranty information.
+                </p>
+            </section>
+            <section class="product-sention">
+                <div class="table-heading">
+                    <h2>My Products(4)</h2>
+                    <p id="textColorBody">Showing 1-4 of 4 products</p>
+                </div>
+                <div class="table-container">
+                    <table class="product-table">
+                        <thead>
+                        <tr>
+                            <th>Select</th>
+                            <th>Product</th>
+                            <th>Category</th>
+                            <th>Purchase Date</th>
+                            <th>Expiry Date</th>
+                            <th>Warranty Status</th>
+                            <th>Actions</th>
+                        </tr>
+                        </thead>
+                        <tbody id="My-products-body"></tbody>
+                    </table>
+                </div>
+                <div class="table-footer">
+                    <div class="rows-control">
+                        <label for="rows">Rows per page:</label>
+                        <select id="rows" name="rows">
+                            <option value="10">10</option>
+                            <option value="20">20</option>
+                            <option value="50">50</option>
+                        </select>
+                    </div>
+                    <div class="pagination">
+                        <a href="products.html">
+                            &lt;
+                        </a>
+                        <span class="current-page">1</span>
+                        <a class="current-page">
+                            &gt;
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <div id="footer-container"></div>
+    <script src="../../index.js" defer></script>
+    <script src="../js/products.js" defer></script>
+</body>
+</html>

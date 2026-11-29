@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Form</title>
+    <link rel="stylesheet" href="009_Asma.css">
+</head>
+
+<body>
+    <form id="myForm" method="Get">
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <div class="formContent" >
+                <div class="card1">
+                    <label for="name" class="Heading">Full Name:</label>
+                    <span id="nameError" class="error"></span>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name"><br></br>
+                    
+
+                    <label for="email" class="Heading">Email Address</label>
+                    <span id="emailError" class="error"></span>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address"><br></br>
+                    
+
+                    <label for="age" class="Heading">Age</label>
+                    <span id="ageError" class="error"></span>
+                    <input type="number" id="age" name="age" placeholder="Enter your age"><br></br>
+                    
+                </div>
+
+                <div class="card2">
+                    <label for="PhoneNo" class="Heading">Phone Number</label>
+                    <span id="phoneError" class="error"></span>
+                    <input type="tel" id="PhoneNo" name="PhoneNo" placeholder="03XXXXXXXXX"><br></br>
+
+                    <label for="gender" class="Heading">Gender</label>
+                    <span id="genderError" class="error"></span>
+                    <label for="male">Male</label>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="female">Female</label>
+                    <input type="radio" id="female" name="gender" value="female"><br></br>
+
+                    <label for="City" class="Heading">City</label>
+                    <span id="cityError" class="error"></span>
+                    <select name="City" id="City">
+                        <option value="" disabled selected>Select a city</option>
+                        <optgroup label="Punjab">
+                            <option value="Lahore">Lahore</option>
+                            <option value="Faisalabad">Faisalabad</option>
+                            <option value="Rawalpindi">Rawalpindi</option>
+                        </optgroup>
+                        <optgroup label="Sindh">
+                            <option value="Karachi">Karachi</option>
+                            <option value="Hyderabad">Hyderabad</option>
+                            <option value="Sukkur">Sukkur</option>
+                        </optgroup>
+                        <optgroup label="Khyber Pakhtunkhwa">
+                            <option value="Peshawar">Peshawar</option>
+                            <option value="Mardan">Mardan</option>
+                            <option value="Abbottabad">Abbottabad</option>
+                        </optgroup>
+                        <optgroup label="Balochistan">
+                            <option value="Quetta">Quetta</option>
+                            <option value="Gwadar">Gwadar</option>
+                            <option value="Turbat">Turbat</option>
+                        </optgroup>
+                        <optgroup label="Azad Kashmir">
+                            <option value="Muzaffarabad">Muzaffarabad</option>
+                            <option value="Mirpur">Mirpur</option>
+                            <option value="Kotli">Kotli</option>
+                        </optgroup>
+                    </select><br></br>
+                    
+                </div>
+
+
+                <div class="card3">
+                    <div class="Heading">
+                        <label for="interests">Interests</label>
+                        <em>(Select one or more)</em>
+                        <span id="interestsError" class="error"></span>
+                    </div>
+
+                    <div class="CheckBoxGrid">
+                        <label for="sports">
+                            <input type="checkbox" id="sports" name="interests" value="sports">
+                            Sports
+                        </label>
+                        <label for="music">
+                            <input type="checkbox" id="music" name="interests" value="music">
+                            Music
+                        </label>
+                        <label for="reading">
+                            <input type="checkbox" id="reading" name="interests" value="reading">
+                            Reading
+                        </label>
+                        <label for="traveling">
+                            <input type="checkbox" id="traveling" name="interests" value="traveling">
+                            Traveling
+                        </label>
+                        <label for="Photography">
+                            <input type="checkbox" id="Photography" name="interests" value="Photography">
+                            Photography
+                        </label>
+                    </div>
+                </div>
+
+
+                <div class="card4">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </div>
+            </div>
+        </fieldset>
+    </form>
+    <script src="009_Asma.js" ></script>
+</body>
+
+</html>

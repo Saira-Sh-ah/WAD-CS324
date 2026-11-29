@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="030_Saira.css">
+    <title>FORM</title>
+</head>
+<body>
+    <div>
+        <h1>Product Registration Form</h1>
+        <p class="description">Enter your details!</p>
+        <form id="productForm" novalidate>
+            <!-- Customer Name -->
+            <div class="form-group">
+                <label for="customerName">Customer Name</label>
+                <input type="text" id="customerName"
+                    placeholder="Enter your full name">
+                <small id="customerNameError" class="error-message"></small>
+            </div>
+            <!-- Email -->
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                    placeholder="example@gmail.com">
+                <small id="emailError" class="error-message"></small>
+            </div>
+            <!-- Phone -->
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone"
+                    placeholder="03XXXXXXXXX">
+                <small id="phoneError" class="error-message"></small>
+            </div>
+            <!-- Product Name -->
+            <div class="form-group">
+                <label for="productName">Product Name</label>
+                <input type="text" id="productName"
+                    placeholder="Enter product name">
+                <small id="productNameError" class="error-message"></small>
+            </div>
+            <!-- Purchase Price -->
+            <div class="form-group">
+                <label for="price">Purchase Price (PKR)</label>
+                <input type="number" id="price"
+                    placeholder="Enter purchase price">
+                <small id="priceError" class="error-message"></small>
+            </div>
+            <!-- Product Category -->
+            <div class="form-group">
+                <label for="category">Product Category</label>
+
+                <select id="category">
+                    <option value="">Select Category</option>
+                    <option value="Mobile">Mobile</option>
+                    <option value="Laptop">Laptop</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Home Appliances">Home Appliances</option>
+                </select>
+                <small id="categoryError" class="error-message"></small>
+            </div>
+            <!-- Warranty Duration -->
+            <div class="form-group">
+                <label>Warranty Duration</label>
+
+                <div class="options">
+                    <label>
+                        <input type="radio" name="warranty" value="6 Months">
+                        6 Months
+                    </label>
+
+                    <label>
+                        <input type="radio" name="warranty" value="1 Year">
+                        1 Year
+                    </label>
+                    <label>
+                        <input type="radio" name="warranty" value="2 Years">
+                        2 Years
+                    </label>
+                </div>
+                <small id="warrantyError" class="error-message"></small>
+            </div>
+            <!-- Terms -->
+            <div class="form-group">
+                <label class="terms-label">
+                    <input type="checkbox" id="terms">
+                    I agree to the terms and conditions.
+                </label>
+
+                <small id="termsError" class="error-message"></small>
+            </div>
+
+            <button type="submit">Register Product</button>
+
+        </form>
+        <p id="successMessage"></p>
+    </div>
+    <script src="030_Saira.js"></script>
+    </div>
+    
+</body>
+</html>

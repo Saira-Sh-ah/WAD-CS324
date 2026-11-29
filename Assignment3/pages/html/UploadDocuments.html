@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../css/Colouring.css">
+    <link rel="stylesheet" href="../css/stylesheet.css">
+    <link rel="stylesheet" href="../../index.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UploadDocument</title>
+
+    <script src="../js/UploadDocuments.js"></script>
+</head>
+
+<body id="textColorBody">
+    <div id="header-container"></div>
+
+    <div class="layout">
+        <div id="sidebar-container"></div>
+        <main class="main-content">
+            <h2>Welcome Back!</h2>
+            <h2>Upload Your Documents!</h2>
+            <p>Upload your receipts, invoices of warrenty cards! lets do it:!</p>
+            <section class="upload-section">
+                <h3>Select Your document</h3>
+                <form id="upload-form"  method="post" action="#" enctype="multipart/form-data">
+                    <label for="document">chooose A document:</label>
+                    <input type="file" id="document" name="Document" accept=".pdf, .doc, .png, .jpg, .jpeg, .docx"
+                        required>
+                    <p>Accepted Formats:.pdf, .doc, .png, .jpg, .jpeg, .docx </p>
+                    <button type="submit">Submit</button>
+                </form>
+            </section>
+
+
+            <section class="extraction-section">
+                <h3>Extracting Information</h3>
+
+                <form id="product-form" action="#" method="post">
+
+                    <div class="extraction-fields" id="extraction-field">
+
+                    </div>
+
+                    <div class="extraction-buttons">
+                        <button type="submit">Save Product</button>
+                        <button type="reset" class="cancel-button">Cancel</button>
+                        <button type="button" class="view-button">
+                            View Document
+                        </button>
+                    </div>
+                    
+                     <p id="save-message" class="success-message"></p>
+
+                </form>
+            </section>
+            <section class="uploaded-documents">
+                <h3>Uploaded Documents</h3>
+
+                <div id="uploaded-document-list">
+
+                </div>
+            </section>
+        </main>
+    </div>
+    <div id="footer-container"></div>
+    <script src="../../index.js" defer></script>
+
+</body>
+
+</html>

@@ -1,0 +1,904 @@
+/* By Saira Shah */
+
+/* =========================
+   GENERAL STYLING
+========================= */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.top-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 14px 16px;
+    border-bottom: 1px solid black;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 19px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.logo-image {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+/* Existing search bar */
+.search-line,
+.top-search {
+    order: 3;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    max-width: none;
+}
+
+.search-line input,
+.top-search input {
+    flex: 1;
+    min-width: 0;
+    width: 0;
+    padding: 11px 12px;
+    font-size: 14px;
+    border: 1px solid black;
+    border-radius: 7px;
+}
+
+.search-line button,
+.top-search button {
+    padding: 11px 13px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.label-for-search {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Existing user navigation */
+.user-navbar,
+.user-area {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.user-navbar a,
+.user-area a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+}
+
+.nav-icon,
+.header-icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.profile-icon {
+    width: 34px;
+    height: 34px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Keyboard accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #168caa;
+    outline-offset: 3px;
+}
+
+
+/* =========================
+   SIDEBAR AND LAYOUT
+========================= */
+
+.sidebar {
+    width: 100%;
+    flex: 0 0 auto;
+    padding: 12px 8px;
+    background-color: aliceblue;
+    position: relative;
+    height: auto;
+    overflow: visible;
+}
+
+/* Support both old and new sidebar navigation classes */
+.sidebar nav,
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar nav a,
+.sidebar-nav a {
+    display: block;
+    padding: 12px;
+    border-radius: 6px;
+    color: rgb(17, 27, 27);
+}
+
+.sidebar nav a.active,
+.sidebar-nav a.active {
+    background-color: #a8b7cb;
+    color: white;
+    font-weight: bold;
+}
+
+/* Support both layout class names */
+.sider-layout,
+.layout {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+/* Hamburger button */
+.menu-button {
+    display: none;
+    cursor: pointer;
+    font-size: 24px;
+    padding: 8px;
+    border: none;
+}
+
+/* Main dashboard content */
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 20px;
+}
+
+
+/* =========================
+   DASHBOARD CARDS
+========================= */
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    border: 1px solid black;
+}
+
+.summary-card {
+    padding: 20px;
+    border-radius: 8px;
+    background-color: rgb(175, 174, 172);
+    border: 1px solid rgb(14, 8, 1);
+}
+
+.warrenties {
+    margin-top: 30px;
+}
+
+
+/* =========================
+   DOCUMENT FILTER AND SORT
+========================= */
+
+.document-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.document-controls input,
+.document-controls select {
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 6px;
+    font-size: 14px;
+    min-width: 180px;
+    flex: 1;
+}
+
+
+/* =========================
+   WARRANTY FILTER AND SORT
+========================= */
+
+.warranty-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.warranty-controls input,
+.warranty-controls select {
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 6px;
+    font-size: 14px;
+    min-width: 180px;
+    flex: 1;
+}
+
+
+/* =========================
+   TABLES
+========================= */
+
+.warrenties table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+.warrenties th,
+.warrenties td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid black;
+}
+
+.warrenties th {
+    font-weight: bold;
+}
+
+.warrenties tbody tr:hover {
+    background-color: rgb(169, 185, 171);
+}
+
+.table-box {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+
+/* =========================
+   DASHBOARD BUTTONS
+========================= */
+
+.dashboardbuttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.dashboardbuttons a {
+    display: inline-block;
+    padding: 12px 18px;
+    background-color: rgb(227, 218, 218);
+    color: rgba(13, 7, 0, 0.947);
+    border: 1px solid black;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.dashboardbuttons a:hover {
+    background-color: aliceblue;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer,
+.footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px 16px;
+    background-color: rgb(210, 198, 183);
+    align-items: center;
+    width: 100%;
+    border-top: 1px solid black;
+    text-align: center;
+}
+
+footer p,
+.footer p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.social-icons a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-icons img {
+    display: block;
+    width: 30px;
+    height: 30px;
+    max-width: 30px;
+    object-fit: contain;
+}
+
+
+/* =========================
+   UPLOAD DOCUMENT SECTION
+========================= */
+
+.success-message {
+    margin-top: 12px;
+    min-height: 35px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.upload-section {
+    width: 100%;
+    max-width: 650px;
+    margin-top: 24px;
+    padding: 24px;
+    background-color: azure;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+
+.upload-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.upload-section input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.upload-section button {
+    padding: 12px;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.upload-section button:hover {
+    background-color: azure;
+}
+
+
+/* =========================
+   EXTRACTION SECTION
+========================= */
+
+.extraction-section {
+    width: 100%;
+    max-width: 650px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+.extraction-section h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #cccccc;
+    font-size: 20px;
+}
+
+.extraction-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 20px;
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.field-group label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.field-group input {
+    width: 100%;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.extraction-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid #cccccc;
+}
+
+.extraction-buttons button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 5px;
+    background-color: #234b82;
+    color: white;
+    cursor: pointer;
+}
+
+.extraction-buttons .cancel-button,
+.extraction-buttons .view-button {
+    background-color: #eeeeee;
+    color: #222222;
+    border: 1px solid #cccccc;
+}
+
+.extraction-buttons button:hover {
+    opacity: 0.85;
+}
+
+
+/* =========================
+   REMINDERS
+========================= */
+
+.reminder-container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    gap: 20px;
+}
+
+.main-content1 {
+    flex: 1;
+    min-width: 0;
+    padding: 20px;
+}
+
+.main-content h2 {
+    margin: 0 0 25px;
+    font-size: 19px;
+}
+
+.card-for-reminder {
+    width: 100%;
+    min-width: 0;
+    min-height: 120px;
+    padding: 13px;
+    margin: 0;
+    background-color: #cccccc;
+    border-radius: 8px;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 786px) {
+
+    .sider-layout,
+    .layout {
+        flex-direction: column;
+    }
+
+    #sidebar-container .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        overflow: visible;
+        padding: 10px;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    #sidebar-container .sidebar nav,
+    #sidebar-container .sidebar .sidebar-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 10px;
+        width: 200px;
+        padding: 10px;
+        flex-direction: column;
+        gap: 8px;
+        background-color: #e8f2ff;
+        z-index: 1000;
+    }
+
+    #sidebar-container .sidebar nav.active,
+    #sidebar-container .sidebar .sidebar-nav.active {
+        display: flex;
+    }
+
+    #sidebar-container .sidebar nav a,
+    #sidebar-container .sidebar .sidebar-nav a {
+        display: block;
+        width: 100%;
+    }
+
+    #sidebar-container .sidebar .logout {
+        display: none;
+    }
+
+    #sidebar-container .sidebar nav.active + .logout {
+        display: block;
+        position: absolute;
+        top: calc(100% + 230px);
+        left: 10px;
+        width: 200px;
+        padding: 15px;
+        background-color: #e8f2ff;
+        z-index: 1000;
+    }
+
+    .top-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-line,
+    .top-search {
+        width: 100%;
+    }
+
+    .search-line input,
+    .top-search input {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .user-navbar,
+    .user-area {
+        justify-content: center;
+    }
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (min-width: 600px) and (max-width: 999px) {
+
+    .top-header {
+        gap: 18px;
+        padding: 18px 24px;
+    }
+
+    .brand {
+        font-size: 22px;
+    }
+
+    .logo-image {
+        width: 40px;
+        height: 40px;
+    }
+
+    .search-line,
+    .top-search {
+        order: 3;
+        width: 100%;
+        max-width: none;
+    }
+
+    .search-line input,
+    .top-search input {
+        font-size: 15px;
+    }
+
+    .user-navbar,
+    .user-area {
+        gap: 16px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .summary-card {
+        padding: 16px;
+        min-width: 0;
+    }
+
+    .sidebar {
+        width: 190px;
+        flex: 0 0 190px;
+        padding: 16px 10px;
+        background-color: aliceblue;
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        overflow-y: auto;
+        align-self: flex-start;
+    }
+
+    .sider-layout,
+    .layout {
+        flex-direction: row;
+    }
+
+    .main-content {
+        padding: 16px;
+    }
+
+    .dashboard-buttons {
+        gap: 10px;
+    }
+
+    footer,
+    .footer {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px;
+        padding: 22px 32px;
+    }
+
+    footer p,
+    .footer p {
+        font-size: 14px;
+    }
+
+    .social-icons {
+        gap: 14px;
+        flex-shrink: 0;
+    }
+
+    .social-icons a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .social-icons img {
+        display: block;
+        width: 30px;
+        height: 30px;
+        object-fit: contain;
+    }
+
+    .extraction-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .extraction-section {
+        padding: 15px;
+    }
+
+    .reminder-container {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        gap: 12px;
+        border: none;
+    }
+
+    .main-content1 {
+        width: 100%;
+        padding: 10px 8px;
+    }
+
+    .main-content1 h2 {
+        font-size: 19px;
+        margin-bottom: 18px;
+    }
+
+    .card-for-reminder {
+        width: 100%;
+        min-height: 10px;
+        padding: 16px;
+        border-radius: 8px;
+        background-color: #cccccc;
+    }
+}
+
+
+/* =========================
+   LAPTOP AND DESKTOP
+========================= */
+
+@media (min-width: 1000px) {
+
+    .top-header {
+        flex-wrap: nowrap;
+        gap: 28px;
+        padding: 18px 32px;
+    }
+
+    .brand {
+        font-size: 26px;
+    }
+
+    .logo-image {
+        width: 44px;
+        height: 44px;
+    }
+
+    .search-line,
+    .top-search {
+        order: 0;
+        flex: 1;
+        width: auto;
+        margin-left: auto;
+        max-width: 540px;
+    }
+
+    .search-line input,
+    .top-search input {
+        font-size: 15px;
+        padding: 12px 18px;
+    }
+
+    .search-line button,
+    .top-search button {
+        padding: 12px 18px;
+    }
+
+    .user-navbar,
+    .user-area {
+        gap: 20px;
+    }
+
+    .profile-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .sider-layout,
+    .layout {
+        flex-direction: row;
+    }
+
+    .sidebar {
+        width: 220px;
+        padding: 20px 15px;
+        flex: 0 0 220px;
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        overflow-y: auto;
+        align-self: flex-start;
+    }
+
+    .dashboard-buttons {
+        gap: 16px;
+    }
+
+    footer,
+    .footer {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 22px 32px;
+    }
+
+    footer p,
+    .footer p {
+        font-size: 15px;
+    }
+
+    .social-icons {
+        gap: 16px;
+    }
+
+    .main-content1 {
+        width: 100%;
+        padding: 10px 8px;
+    }
+
+    .main-content1 h2 {
+        font-size: 19px;
+        margin-bottom: 18px;
+    }
+
+    .card-for-reminder {
+        min-height: 6px;
+        padding: 10px;
+    }
+
+    .card-for-reminder h3 {
+        margin: 15px 0 20px;
+        font-size: 15px;
+    }
+}
+
+
+/* =========================
+   DESKTOP SIDEBAR NAVIGATION
+========================= */
+
+@media (min-width: 787px) {
+
+    #sidebar-container .sidebar {
+        width: 220px;
+        flex: 0 0 220px;
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        overflow-y: auto;
+        padding: 20px 15px;
+    }
+
+    #sidebar-container .menu-button {
+        display: none;
+    }
+
+    #sidebar-container .sidebar nav,
+    #sidebar-container .sidebar .sidebar-nav {
+        display: flex;
+        position: static;
+        width: 100%;
+        padding: 0;
+        flex-direction: column;
+        gap: 8px;
+        background-color: transparent;
+    }
+
+    #sidebar-container .sidebar nav.active,
+    #sidebar-container .sidebar .sidebar-nav.active {
+        display: flex;
+    }
+
+    #sidebar-container .sidebar .logout {
+        display: block;
+        position: static;
+        width: 100%;
+        padding: 12px;
+    }
+}

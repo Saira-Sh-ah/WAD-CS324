@@ -1,0 +1,112 @@
+/* By Mahnoor*/
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search and filter</title>
+    <!-- <link rel="stylesheet" href="../CSS/Colouring.css"> -->
+    <link rel="stylesheet" href="../CSS/WWD.css">
+</head>
+
+<body id="textColorBody">
+    <div id="header-container"></div>
+
+    <div class="layout">
+        <div id="sidebar-container"></div>
+        <main class="main-content">
+            <h1>Search &amp; Filter</h1>
+            <p class="page-description">
+                Find your products using different search criteria.
+            </p>
+            <section class="filter-card">
+                <h2>Filter Products</h2>
+                <form action="search.html" method="get" class="filter-form">
+
+                    <div class="filter-field">
+                        <label for="product-search">Product Name or Brand</label>
+                        <input type="search" id="product-search" name="product"
+                            placeholder="Enter product name or brand">
+                    </div>
+                    <div class="filter-field">
+                        <label for="category">Category</label>
+                        <select id="category" name="category">
+                            <option value="">All Categories</option>
+                            <option value="Laptops">Laptops</option>
+                            <option value="Mobile phones">Mobile Phones</option>
+                            <option value="Headphone">Headphone</option>
+                            <option value="Printers">Printers</option>
+                        </select>
+                    </div>
+                    <div class="filter-field">
+                        <label for="warranty-status">Warranty Status</label>
+                        <select id="warranty-status" name="status">
+                            <option value="">All Statuses</option>
+                            <option value="active">Active</option>
+                            <option value="expired">Expired</option>
+                        </select>
+                    </div>
+                    <div class="filter-field">
+                        <label for="purchase-date">Purchase Date</label>
+                        <input type="date" id="purchase-date" name="purchase-date">
+                    </div>
+                    <div class="filter-field">
+                        <label for="expiry-date">Warranty Expiry Date</label>
+                        <input type="date" id="expiry-date" name="expiry-date">
+                    </div>
+
+                    <div class="filter-buttons">
+                        <button type="submit">Apply Filters</button>
+                        <button type="reset" class="clear-button">Clear Filters</button>
+                    </div>
+
+                </form>
+            </section>
+            <section class="applied-filters">
+
+                <h2>Applied Filters</h2>
+
+                <div class="filter-tags">
+                    <span class="filter-tag">No filters selected</span>
+                </div>
+
+            </section>
+            <section class="results-section">
+                <div class="table-heading">
+                    <h2>Search Result</h2>
+                    <span id="Search-result-count">4 products found</span>
+                </div>
+                <div class="Sort-control">
+                    <label for="Sort-products">Sort by:</label>
+                    <select id="Sort-products">
+                        <option value="name">Name (A-Z)</option>
+                        <option value="expiry-early">Expiry Date (Earliest)</option>
+                        <option value="expiry-late">Expiry Date (Latest)</option>
+                    </select>
+                </div>
+                <div class="table-wrapper">
+                    <table class="product-table">
+                        <thead>
+                            <tr>
+                                <th>Select</th>
+                                <th>Product</th>
+                                <th>Category</th>
+                                <th>Purchase Date</th>
+                                <th>Warranty Expiry</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="Search-results-body"></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <div id="footer-container"></div>
+    <script src="../../index.js" defer></script>
+    <script src="../js/products.js" defer></script>
+</body>
+
+</html>

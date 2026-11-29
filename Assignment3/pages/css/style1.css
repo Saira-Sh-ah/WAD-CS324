@@ -1,0 +1,554 @@
+/* By Asma Waseem*/
+/*For index.html*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    color: #26364A;
+    background-color: #EAF2FC;
+}
+
+.navbar .logo {
+    height: 50px;
+    width: 60px;
+    margin-left: 10px;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px;
+    z-index: 1000;
+    background-color: #FFF5E9;
+}
+
+#LogInBtn {
+    width: 90px;
+    height: 50px;
+    background-color: #FFFFFF;
+    color: #092D62;
+    border-radius: 30px;
+}
+
+#SignUpBtn {
+    width: 90px;
+    height: 50px;
+    background-color: #092D62;
+    color: white;
+    border-radius: 30px;
+}
+
+.search-container input {
+    height: 50px;
+    width: 400px;
+    border-radius: 30px;
+}
+
+#FeaturesHeading {
+    scroll-margin-top: 120px;
+}
+
+#HowItWorks {
+    scroll-margin-top: 120px;
+}
+
+#HowItWorks li p {
+    background-color: #E8D0B5;
+}
+
+.nav-links,
+.auth-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: #0B2D5C;
+    font-size: 24px;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    font-size: larger;
+    color: #0B2D5C;
+}
+
+.nav-links li:hover {
+    transform: scale(1.05);
+}
+
+.main-logo:hover {
+    transform: scale(1.05);
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.features .icon-box {
+    width: auto;
+    height: 300px;
+    border: 2px solid #382315;
+    margin: 0;
+    border-radius: 15px;
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.25);
+    padding: 20px;
+    background-color: #FFF5E9;
+}
+
+.features .icon-box:hover {
+    transform: scale(1.05);
+}
+
+.icon-box img {
+    width: 200px;
+    height: 200px;
+}
+
+.nav-links a {
+    text-decoration: none;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    flex-direction: row;
+    background-color: #D9B995;
+    padding: 15px 25px;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.main-logo {
+    display: block;
+    margin: auto;
+    width: 700px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/*for SignUp.html*/
+
+.Outer-Box {
+
+    position: relative;
+    width: 50%;
+    margin: auto;
+}
+
+.crossModify {
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.FormModify {
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.25);
+    background-color: #FFFFFF;
+}
+
+.FormModify .LegendElements p,
+h1 {
+
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.FormModify legend {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.LegendElements {
+    width: 100%;
+}
+
+.FormModify fieldset {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.LegendElements p {
+    text-align: center;
+}
+
+.LegendElements img {
+    width: 150px;
+    height: 150px;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    width: 400px;
+    margin: 45px;
+    position: relative;
+    margin: 10px auto;
+}
+
+.input-box img {
+    position: absolute;
+    left: 10px;
+    width: 20px;
+    height: 20px;
+    z-index: 1;
+}
+
+.input-box input {
+    width: 100%;
+    height: 45px;
+    box-sizing: border-box;
+    padding-left: 35px;
+}
+
+.crossModify img {
+    width: 50px;
+    height: 50px;
+}
+
+.SgnUpBtn {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.SgnUpBtn button {
+    width: 90px;
+    height: 50px;
+    background-color: #0B2D5C;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.LoginPart {
+    text-align: center;
+}
+
+.LoginPart p {
+    display: inline;
+}
+
+.LoginPart a {
+    margin-left: 20px;
+}
+
+.Forget {
+    display: flex;
+    align-items: center;
+    width: 400px;
+    position: relative;
+    margin: 10px auto;
+
+}
+
+.Forget a {
+    margin-left: auto;
+}
+
+.WorkingDetails {
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.25);
+    margin: 40px auto 40px auto;
+    position: relative;
+    text-align: center;
+    padding: 40px;
+}
+
+.WorkingDetails h2 {
+    margin-bottom: 30px;
+}
+
+.WorkingDetails ol {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+    padding: 0;
+    list-style: none;
+}
+
+.WorkingDetails li {
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.25);
+    min-height: 150px;
+}
+
+.WorkingDetails li:hover {
+    transform: scale(1.03);
+}
+
+.WorkingDetails li:strong {
+    font-size: 20px;
+}
+
+.WorkingDetails li p {
+    margin-top: 15px;
+}
+
+
+
+/* ================================================= */
+/*                  TABLET VIEW                      */
+/* ================================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* =============== INDEX PAGE =============== */
+
+    .navbar {
+        padding: 10px;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .navbar .logo {
+        margin-left: 0;
+    }
+
+    .nav-links {
+        gap: 12px;
+        font-size: medium;
+    }
+
+    .search-container input {
+        width: 180px;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+        width: 95%;
+        gap: 15px;
+    }
+
+    .features .icon-box {
+        height: auto;
+        min-height: 250px;
+    }
+
+    .icon-box img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .WorkingDetails {
+        padding: 20px;
+    }
+
+    .WorkingDetails ol {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .main-logo {
+        width: 90%;
+        margin-top: 130px;
+    }
+
+    .main-logo img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    footer {
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+
+    /* =============== SIGNUP AND LOGIN PAGES =============== */
+
+    .Outer-Box {
+        width: 75%;
+    }
+
+    .input-box {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .Forget {
+        width: 90%;
+    }
+
+    .LegendElements img {
+        width: 120px;
+        height: 120px;
+    }
+
+}
+
+
+/* ================================================= */
+/*                  MOBILE VIEW                      */
+/* ================================================= */
+
+@media screen and (max-width: 480px) {
+
+    /* =============== INDEX PAGE =============== */
+
+    .navbar {
+        position: relative;
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        font-size: medium;
+    }
+
+    .auth-links {
+        justify-content: center;
+    }
+
+    .search-container {
+        width: 90%;
+    }
+
+    .search-container input {
+        width: 100%;
+    }
+
+    .main-logo {
+        width: 95%;
+        margin-top: 20px;
+    }
+
+    .main-logo img {
+        width: 100%;
+        height: auto;
+    }
+
+    .main-logo h1 {
+        font-size: 25px;
+    }
+
+    .main-logo p {
+        font-size: 14px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+        width: 90%;
+    }
+
+    .features .icon-box {
+        min-height: 220px;
+        padding: 15px;
+    }
+
+    .icon-box img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .WorkingDetails {
+        padding: 15px;
+        margin: 20px auto;
+    }
+
+    .WorkingDetails ol {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .WorkingDetails li {
+        padding: 20px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+
+    /* =============== SIGNUP AND LOGIN PAGES =============== */
+
+    .Outer-Box {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .FormModify fieldset {
+        padding: 15px;
+    }
+
+    .LegendElements img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .LegendElements h1 {
+        font-size: 23px;
+    }
+
+    .LegendElements p {
+        font-size: 13px;
+    }
+
+    .input-box {
+        width: 100%;
+        margin: 12px auto;
+    }
+
+    .input-box input {
+        height: 42px;
+    }
+
+    .crossModify img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .Forget {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    .LoginPart {
+        font-size: 13px;
+    }
+
+}

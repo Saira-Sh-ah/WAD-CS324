@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hunter Registration</title>
+    <link rel="stylesheet" href="004_Mahnoor.css">
+    <script src="004_Mahnoor.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <p class="system-label">SYSTEM INTERFACE</p>
+            <h1>HUNTER REGISTRATION</h1>
+            <p class="subtitle">The System is waiting for your awakening.</p>
+        </header>
+        <form id="hunterForm" novalidate>
+            <section class="form-section">
+                <h2>01. Hunter Identity</h2>
+                <label for="hunterName">Hunter Name</label>
+                <input type="text" id="hunterName" name="hunterName" placeholder="Enter your name">
+                <span class="error" id="nameError"></span>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="hunter@gmail.com">
+                <span class="error" id="emailError"></span>
+                 <label for="phone">Contact Number</label>
+                <input type="text" id="phone" name="phone"
+                    placeholder="03XXXXXXXXX">
+
+                <span class="error" id="phoneError"></span>
+
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age"
+                    placeholder="Enter your age">
+
+                <span class="error" id="ageError"></span>     
+            </section>
+            <section class="form-section">
+                <h2>02. Awakening info </h2>
+                <label for="level">Current Hunter level</label>
+                <input type="number" id="level" name="level"
+                    placeholder="Enter your level">
+
+                <span class="error" id="levelError"></span>
+
+                <label for="rank">Hunter Rank</label>
+                <select id="rank" name="rank">
+                    <option value="">Select your Rank</option>
+                    <option value="E">E-Rank</option>
+                    <option value="D">D-Rank</option>
+                    <option value="C">C-Rank</option>
+                    <option value="B">B-Rank</option>
+                    <option value="A">A-Rank</option>
+                    <option value="S">S-Rank</option>
+                </select>
+                <span class="error" id="rankError"></span>
+                <p class="group-heading">Hunter Class</p>
+
+                <div class="radio-group">
+
+                    <label>
+                        <input type="radio" name="hunterClass" value="Assassin">
+                        Assassin
+                    </label>
+
+                    <label>
+                        <input type="radio" name="hunterClass" value="Mage">
+                        Mage
+                    </label>
+
+                    <label>
+                        <input type="radio" name="hunterClass" value="Tank">
+                        Tank
+                    </label>
+                    <label>
+                        <input type="radio" name="hunterClass" value="Healer">
+                        Healer
+                    </label>
+                </div>
+                <span class="error" id="classError"></span>
+                <div class="checkbox-group">
+                    <label>
+                        <input type="checkbox" id="awakened" name="awakened">
+                        I confirm that I have awakened.
+                    </label>
+                </div>
+
+                <span class="error" id="awakenedError"></span>
+            </section>
+            <section class="form-section">
+                <h2>03. Guild Registration</h2>
+                <label for="guild">Guild Name</label>
+                <input type="text" id="guild" name="guild"
+                    placeholder="Enter guild name">
+
+                <span class="error" id="guildError"></span>
+            </section>
+            <button type="submit" id="registerButton">
+                Register as hunter
+            </button>
+            <p id="successMessage"></p>
+        </form>
+        <footer>
+            <p>SYSTEM NOTICE: All awakened hunters must register.</p>
+            <p>Hunter Association @ 2026</p>
+        </footer>
+    </div>
+</body>
+</html>

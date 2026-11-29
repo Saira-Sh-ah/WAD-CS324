@@ -1,0 +1,269 @@
+
+/* Shared CSS for Header, Sidebar and Footer */
+
+/* Common settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Header */
+.top-header {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 25px;
+    background-color: white;
+    border-bottom: 1px solid #dce3ed;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #244b87;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.logo-image {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+/* Header search */
+.top-search {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+}
+
+.top-search input {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 14px;
+    border: 1px solid #ccd5e2;
+    border-radius: 6px;
+}
+
+.top-search button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #244b87;
+    color: white;
+    cursor: pointer;
+}
+
+/* Header user area */
+.user-area {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.user-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #34435d;
+    text-decoration: none;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.header-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* Main page layout */
+.layout {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    min-height: 80vh;
+}
+
+.main-content {
+    min-width: 0;
+    padding: 30px;
+}
+
+/* Sidebar */
+.sidebar {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    padding: 20px 12px;
+    background-color: #eaf4ff;
+    border-right: 1px solid #d5e3f2;
+}
+
+.sidebar nav {
+    display: none;
+    grid-template-columns: 1fr;
+    align-content: start;
+    gap: 7px;
+}
+
+.sidebar nav.active {
+    display: grid;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    color: #34435d;
+    text-decoration: none;
+}
+
+/* .sidebar a.active {
+    font-weight: bold;
+    border-left: 4px solid #244b87;
+} */
+
+.sidebar .logout {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #cddbeb;
+    border-radius: 0;
+}
+
+/* Hamburger button */
+.menu-button {
+    display: block;
+    cursor: pointer;
+    font-size: 24px;
+    padding: 8px 12px;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 20px 25px;
+    gap: 20px;
+    background-color: rgb(210, 198, 183);
+}
+
+.footer p {
+    margin: 0;
+}
+
+.social-icons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-icons img {
+    display: block;
+    object-fit: contain;
+}
+
+/* Tablet screen */
+@media (max-width: 800px) {
+    .top-header {
+        grid-template-columns: 1fr auto;
+    }
+
+    .top-search {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .main-content {
+        padding: 18px;
+    }
+}
+
+/* Mobile screen */
+@media (max-width: 786px) {
+    .sidebar {
+        width: auto;
+        min-width: 0;
+        height: auto;
+        padding: 10px;
+        position: relative;
+    }
+    .sidebar nav {
+        display: none;
+        grid-template-columns: 1fr;
+        flex-direction: column;
+        gap: 15px;
+        position: absolute;
+        top: 100%;
+        left: 10px;
+        width: 200px;
+        padding: 10px;
+        background-color: #e8f2ff;
+        z-index: 1000;
+    }
+
+    .sidebar nav.active {
+        display: flex;
+    }
+
+    .sidebar nav a {
+        display: block;
+        width: 100%;
+    }
+
+    .sidebar .logout {
+        display: none;
+    }
+
+    .sidebar nav.active + .logout {
+        display: block;
+        position: absolute;
+        top: calc(100% + 230px);
+        left: 10px;
+        width: 200px;
+        padding: 15px;
+        background-color: #e8f2ff;
+        z-index: 1000;
+    }
+}
+
+@media (max-width: 480px) {
+    .top-header {
+        padding: 12px;
+    }
+
+    .user-area {
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .main-content {
+        padding: 12px;
+    }
+}
