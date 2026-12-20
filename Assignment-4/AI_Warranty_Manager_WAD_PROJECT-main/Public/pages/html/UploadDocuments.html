@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Upload Documents</title>
+
+    <link rel="stylesheet" href="/pages/css/Colouring.css">
+    <link rel="stylesheet" href="/pages/css/stylesheet.css">
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="/shared/index.css">
+    <link rel="stylesheet" href="/shared/markdown.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+
+    <script src="/pages/js/UploadDocuments.js" defer></script>
+
+</head>
+
+<body id="textColorBody">
+
+    <!-- Shared website header -->
+    <div id="header-container"></div>
+
+    <div class="layout">
+
+        <!-- Shared website sidebar -->
+        <div id="sidebar-container"></div>
+
+        <main class="main-content">
+
+            <h2>Welcome Back!</h2>
+
+            <h2>Upload Your Documents!</h2>
+
+            <p>
+                Upload your receipts, invoices, or warranty cards!
+            </p>
+
+
+            <!-- ================================= -->
+            <!-- DOCUMENT UPLOAD SECTION -->
+            <!-- ================================= -->
+
+            <section class="upload-section">
+
+                <h3>Select Your Document</h3>
+
+                <form id="upload-form" method="POST" enctype="multipart/form-data">
+
+                    <label for="document">
+                        Choose a document:
+                    </label>
+
+                    <input type="file" id="document" name="document" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg" required>
+
+                    <p>
+                        Accepted formats:
+                        .pdf, .doc, .docx, .png, .jpg, .jpeg
+                    </p>
+
+                    <!-- Upload status message -->
+                    <p id="upload-message"></p>
+
+                    <button type="submit" id="submit-button">
+                        Submit
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- ================================= -->
+            <!-- EXTRACTED PRODUCT INFORMATION -->
+            <!-- ================================= -->
+
+            <section class="extraction-section">
+
+                <h3>Extracting Information</h3>
+
+                <form id="product-form">
+
+                    <!-- JavaScript dynamically creates
+                         the eight product input fields. -->
+                    <div class="extraction-fields" id="extraction-field"></div>
+
+                    <div class="extraction-buttons">
+
+                        <button type="submit" id="save-button">
+                            Save Product
+                        </button>
+
+                        <button type="button" id="cancel-button" class="cancel-button">
+                            Cancel
+                        </button>
+
+                        <button type="button" class="view-button">
+                            View Document
+                        </button>
+
+                    </div>
+
+                    <!-- Save status message -->
+                    <p id="save-message" class="success-message"></p>
+
+                </form>
+
+            </section>
+
+
+            <!-- ================================= -->
+            <!-- PREVIOUSLY UPLOADED DOCUMENTS -->
+            <!-- ================================= -->
+
+            <section class="uploaded-documents">
+
+                <h3>Uploaded Documents</h3>
+
+                <div id="uploaded-document-list"></div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- Shared website footer -->
+    <div id="footer-container"></div>
+
+    <!-- Shared header, sidebar and footer JavaScript -->
+    <script src="/shared/index.js" defer></script>
+
+</body>
+
+</html>
