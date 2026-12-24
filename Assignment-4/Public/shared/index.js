@@ -50,7 +50,7 @@ function createHeader() {
 
     // Notification
     const notification = document.createElement("a");
-    notification.href = "#";
+    notification.href = "/Reminders.html";
     notification.className = "user-link";
 
     const notificationImage = document.createElement("img");
